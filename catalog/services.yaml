@@ -47,6 +47,8 @@ metadata:
   description: Serviço responsável por processar pagamentos
   annotations:
     backstage.io/techdocs-ref: dir:./payment-api
+    backstage.io/kubernetes-id: payment-api
+    backstage.io/kubernetes-namespace: pagamentos
   tags:
     - python
     - payments
