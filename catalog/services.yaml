@@ -45,6 +45,8 @@ metadata:
   name: payment-api
   title: Payment API
   description: Serviço responsável por processar pagamentos
+  annotations:
+    backstage.io/techdocs-ref: dir:./payment-api
   tags:
     - python
     - payments

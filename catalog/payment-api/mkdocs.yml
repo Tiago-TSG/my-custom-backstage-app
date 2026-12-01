@@ -1,0 +1,7 @@
+site_name: Payment API
+site_description: Documentação do serviço de pagamentos
+nav:
+  - Início: index.md
+  - Arquitetura: architecture.md
+plugins:
+  - techdocs-core
